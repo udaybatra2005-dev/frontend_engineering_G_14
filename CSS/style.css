@@ -1,0 +1,29 @@
+body {
+    background-color : black; 
+    color : black ;
+    text-align : center ;  
+    background-image:url('campus-pic.jpg'); 
+}
+
+.header {
+    text-align: center;
+}
+
+#header2 {
+    font-family: "Geist Pixel", sans-serif;
+    font-optical-sizing: auto;
+}
+
+h3 {
+    font-family: "Montenegrin Gothic One", serif;
+    font-weight: 400;
+}  
+
+h4 {
+
+}
+
+p {
+    font-family: "Playwrite ID", cursive;
+    font-optical-sizing: auto;
+}
